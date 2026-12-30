@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="weitakaodaxue — profile banner">
+  <title>weitakaodaxue — profile</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071018"/>
+      <stop offset="0.55" stop-color="#0B1D2B"/>
+      <stop offset="1" stop-color="#0E2A36"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="0.55" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#7DD3FC" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <rect width="1200" height="260" fill="url(#dots)"/>
+  <circle cx="1150" cy="8" r="260" fill="url(#glow)"/>
+
+  <!-- top accent and eyebrow -->
+  <rect x="64" y="44" width="46" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="126" y="52" fill="#5EEAD4" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" letter-spacing="3.2">PROFILE / 2026</text>
+
+  <!-- name + tagline -->
+  <text x="62" y="132" fill="#F8FAFC" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="2.5">WEITAKAODAXUE</text>
+  <text x="64" y="177" fill="#CBD5E1" font-family="'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="25" font-weight="500" letter-spacing="1.2">把设备端，接到屏幕端。</text>
+
+  <!-- stack strip -->
+  <text x="64" y="225" fill="#94A3B8" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.5" letter-spacing="1.2">C / STM32   ·   PYTHON / TYPESCRIPT   ·   VUE / THREE.JS</text>
+
+  <!-- right-hand "resume card" -->
+  <rect x="826" y="40" width="310" height="180" rx="18" fill="#081724" fill-opacity="0.86" stroke="#1E3A4A" stroke-width="1.5"/>
+  <circle cx="852" cy="66" r="4" fill="#5EEAD4"/>
+  <circle cx="866" cy="66" r="4" fill="#38BDF8" fill-opacity="0.8"/>
+  <circle cx="880" cy="66" r="4" fill="#818CF8" fill-opacity="0.8"/>
+  <text x="900" y="71" fill="#64748B" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="12" letter-spacing="1.2">~/focus</text>
+
+  <text x="852" y="112" fill="#E2E8F0" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="600">device → data → screen</text>
+  <rect x="852" y="128" width="246" height="1" fill="#1E3A4A"/>
+
+  <text x="852" y="153" fill="#94A3B8" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="12.5" letter-spacing="1.1">BUILD IT.</text>
+  <text x="852" y="173" fill="#94A3B8" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="12.5" letter-spacing="1.1">MEASURE IT.</text>
+  <text x="852" y="193" fill="#5EEAD4" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.1">WRITE IT DOWN.</text>
+
+  <rect x="0" y="257" width="1200" height="3" fill="url(#accent)" fill-opacity="0.85"/>
+</svg>
